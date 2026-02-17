@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Weather App</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="glass">
+    <h2>WeatherStack</h2>
+    <input id="city" placeholder="Enter City">
+
+    <div class="btns">
+        <button onclick="current()">Current</button>
+        <button onclick="historical()">Historical</button>
+        <button onclick="timeseries()">Time-Series</button>
+        <button onclick="forecast()">Forecast</button>
+    </div>
+
+    <div id="icon"></div>
+    <div id="output"></div>
+
+    <canvas id="chart"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

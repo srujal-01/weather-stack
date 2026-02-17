@@ -1,0 +1,57 @@
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(120deg,#141e30,#243b55);
+  font-family:'Segoe UI';
+}
+
+.glass{
+  width:380px;
+  padding:30px;
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(20px);
+  border-radius:25px;
+  color:white;
+  text-align:center;
+  box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+
+input{
+  width:90%;
+  padding:12px;
+  border:none;
+  border-radius:12px;
+  outline:none;
+  font-size:16px;
+}
+
+button{
+  margin:5px;
+  padding:10px 15px;
+  border:none;
+  border-radius:12px;
+  background:rgba(255,255,255,0.3);
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:rgba(255,255,255,0.5);
+}
+
+#icon img{
+  width:90px;
+}
+
+#output{
+  margin-top:10px;
+  font-size:16px;
+}
+
+canvas{
+  margin-top:15px;
+}
